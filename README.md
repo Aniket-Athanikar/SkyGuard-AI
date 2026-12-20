@@ -21,7 +21,7 @@ SkyGuard AI demonstrates how an AI-assisted security workflow can turn drone tel
 
 ## Architecture
 
-
+```text
                  Demo Scenario
               (Telemetry + Frames)
                        |
@@ -62,7 +62,7 @@ SkyGuard AI demonstrates how an AI-assisted security workflow can turn drone tel
        Frame Explorer
        Object Tracking
        Alerts Center
-
+```
 
 ### Main processing flow
 
@@ -88,7 +88,7 @@ SkyGuard AI demonstrates how an AI-assisted security workflow can turn drone tel
 
 ## Project structure
 
-
+```text
 SkyGuardAI/
 ├── app.py
 ├── components/
@@ -120,7 +120,7 @@ SkyGuardAI/
 ├── styles/
 │   └── theme.py
 └── tests/
-
+```
 
 The tree above highlights the main application modules. Additional configuration, model, and test files may also be present.
 
@@ -171,9 +171,9 @@ streamlit run app.py
 
 Open the local URL printed by Streamlit, usually:
 
-
+```text
 http://localhost:8501
-
+```
 
 The application requires a reachable MySQL database for persisted monitoring data and database-backed dashboard features.
 
