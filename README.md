@@ -6,6 +6,12 @@ SkyGuard AI demonstrates how an AI-assisted security workflow can turn drone tel
 
 > **Prototype scope:** Video is simulated with text-based frame descriptions and telemetry, as permitted by the assignment. This project does not currently require live CCTV or real-time video ingestion.
 
+##  Live Demo
+
+**[Open SkyGuard AI — Live Application](https://aniket-athanikar-skyguard-ai-app-lgmcom.streamlit.app/)**
+
+The application is deployed on Streamlit Community Cloud.
+
 ## Features
 
 - **Simulated drone monitoring:** Process demo telemetry and text descriptions of individual video frames.
