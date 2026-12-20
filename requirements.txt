@@ -2,6 +2,7 @@ streamlit
 langgraph
 langchain-core
 langchain-openai
+mysql-connector-python
 pydantic
 python-dotenv
 sqlalchemy
